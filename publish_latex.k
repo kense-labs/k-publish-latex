@@ -1,7 +1,7 @@
 namespace publish_latex;
 
 import std;
-import .internal.core;
+import .internal.publish_latex_core;
 
 struct FormulaBox {
     ok:        bool = false,
@@ -26,7 +26,7 @@ fn layout_formula(tex: const u8[:]) -> FormulaBox {
     var width: i64 = 0;
     for i in 0..tex.len {
         let c = tex[i];
-        if c == 123 { depth += 1; max_d = core::max_i64(max_d, depth); }
+        if c == 123 { depth += 1; max_d = publish_latex_core::max_i64(max_d, depth); }
         else if c == 125 {
             depth -= 1;
             if depth < 0 { return FormulaBox { ok: false, rc: 2, .. }; }

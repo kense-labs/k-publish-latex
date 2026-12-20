@@ -1,4 +1,4 @@
-namespace core;
+namespace publish_latex_core;
 
 import std;
 
