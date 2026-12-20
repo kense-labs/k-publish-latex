@@ -1,6 +1,6 @@
 # k-publish-latex
 
-K1956 · 数学表达式排版 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1956 · 数学表达式排版 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 LaTeX 数学表达式语法与排版盒尺寸计算器，校验花括号嵌套、上/下标操作数与反斜杠命令，估算公式宽度与行高。
 
@@ -11,7 +11,7 @@ LaTeX 数学表达式语法与排版盒尺寸计算器，校验花括号嵌套�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import publish_latex;`：
 
 ```sh
-k add kense-labs/k-publish-latex --version "^0.1.0"
+k add kense-labs/k-publish-latex --version "^0.1.1"
 k lock
 k audit
 ```
