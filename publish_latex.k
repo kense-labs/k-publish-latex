@@ -10,14 +10,14 @@ struct FormulaBox {
     max_depth: i64  = 0,
 }
 
-fn latex_diagnostic(rc: i64) -> const u8[:] {
+inline fn latex_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_latex_formula"; }
     if rc == 2 { return "unbalanced_latex_braces"; }
     return "dangling_script_operator";
 }
 
-fn layout_formula(tex: const u8[:]) -> FormulaBox {
+inline fn layout_formula(tex: const u8[:]) -> FormulaBox {
     if tex.len == 0 {
         return FormulaBox { ok: false, rc: 1, .. };
     }
